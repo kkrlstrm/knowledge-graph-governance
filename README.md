@@ -1,7 +1,7 @@
 # kgg — governance for agent memory
 
 <!-- portfolio-status -->
-**Status:** Reference implementation — extracted from a private production GTM system; tenant data, provider adapters, and company-specific policy stay private. · **Layer:** Knowledge governance · **[Portfolio map ›](https://github.com/kkrlstrm)**
+**Status:** Reference implementation — extracted from a private internal GTM platform in production use; tenant data, provider adapters, and company-specific policy stay private. · **Layer:** Context and knowledge · **[Portfolio map ›](https://github.com/kkrlstrm)**
 
 ## Govern what your agents are allowed to remember
 
