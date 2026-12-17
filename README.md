@@ -410,7 +410,7 @@ Apache-2.0. Contributions welcome.
 
 Part of a portfolio of **governed, AI-native GTM systems** — reference implementations and reusable patterns extracted from a private production stack. In that system this is the deterministic write gate that keeps agent-proposed graph memory honest.
 
-**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)**
+**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)** · Built by [Kai Karlstrom](https://kaikarlstrom.com)
 
 Works with:
 - [agent-tenancy](https://github.com/kkrlstrm/agent-tenancy) — isolates which tenant a write belongs to
